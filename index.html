@@ -1,32 +1,35 @@
 <html>
-    <head>
-        <link rel="stylesheet" href="index.css">
-    </head>
-    <body>
-        <div class="container">
-            <div>
-                <h3>HOME</h3>
-                <div class="pointBox">
-                    <h1 id="homeCount">0</h1>
-                </div>
-                <div class="buttonWrap">
-                    <button class="plusBtn" id="HomeAdd1" onclick="homePlusOne()">+1</button>
-                    <button class="plusBtn" id="HomeAdd2" onclick="homePlusTwo()">+2</button>
-                    <button class="plusBtn" id="HomeAdd3" onclick="homePlusThree()">+3</button>
-                </div>
+
+<head>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="container">
+        <div>
+            <h3>HOME</h3>
+            <div class="pointBox">
+                <h1 id="homeCount">0</h1>
             </div>
-            <div>
-                <h3>GUEST</h3>
-                <div class="pointBox">
-                    <h1 id="guestCount">0</h1>
-                </div>
-                <div class="buttonWrap">
-                    <button class="plusBtn" id="guestAdd1" onclick="guestPlusOne()">+1</button>
-                    <button class="plusBtn" id="guestAdd2" onclick="guestPlusTwo()">+2</button>
-                    <button class="plusBtn" id="guestAdd3" onclick="guestPlusThree()">+3</button>
-                </div>
+            <div class="buttonWrap">
+                <button class="plusBtn" id="HomeAdd1" onclick="homePlusOne()">+1</button>
+                <button class="plusBtn" id="HomeAdd2" onclick="homePlusTwo()">+2</button>
+                <button class="plusBtn" id="HomeAdd3" onclick="homePlusThree()">+3</button>
             </div>
         </div>
-        <script src="index.js"></script>
-    </body>
+        <div>
+            <h3>AWAY</h3>
+            <div class="pointBox">
+                <h1 id="guestCount">0</h1>
+            </div>
+            <div class="buttonWrap">
+                <button class="plusBtn" id="guestAdd1" onclick="guestPlusOne()">+1</button>
+                <button class="plusBtn" id="guestAdd2" onclick="guestPlusTwo()">+2</button>
+                <button class="plusBtn" id="guestAdd3" onclick="guestPlusThree()">+3</button>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+
 </html>
